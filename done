@@ -1,0 +1,6 @@
+{
+    {name = "Teshar", pattern = "14513;1065353216;3203;3208;3213::", skill1 = 3208, skill2 = 23413, skill3 = 3213, skill4 = nil},
+    {name = "Sigrid", pattern = "28215;1065353216;18005;18010;18015::", skill1 = 18015, skill2 = 18015, skill3 = 18015, skill4 = nil},
+    {name = "Kaki", pattern = "25112;1065353216;15002;15007;15012::", skill1 = nil, skill2 = nil, skill3 = nil, skill4 = 13618},
+    {name = "Kingki", pattern = "25151;1065353216;15003;15008;15013::", skill1 = nil, skill2 = nil, skill3 = nil, skill4 = 13618}
+}
